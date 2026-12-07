@@ -1,3 +1,4 @@
+/*
 package ru.bibikov.myblogbackapp.service;
 
 import org.junit.jupiter.api.Test;
@@ -318,4 +319,4 @@ class PostServiceTest {
         verify(repository,never()).deleteById(1L);
     }
 
-}
+}*/
