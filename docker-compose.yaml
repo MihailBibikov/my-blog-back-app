@@ -4,8 +4,8 @@ services:
     container_name: blog-back-app-postgres
     environment:
       POSTGRES_DB: blog-back-app
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: ${POSTGRES_USER:?Required}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Required}
     ports:
       - "5432:5432"
     volumes:
@@ -13,7 +13,7 @@ services:
     networks:
       - blog_back_app_net
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U user -d blog-back-app"]
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
       interval: 10s
       timeout: 5s
       retries: 5
