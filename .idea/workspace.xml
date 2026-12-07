@@ -9,20 +9,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="97927df4-5bf7-490a-a0d6-6bd923acffa4" name="Changes" comment="Внес некоторые правки">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/controller/ImageRestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/controller/ImageRestController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/controller/PostRestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/controller/PostRestController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/model/Comment.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/model/Comment.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/model/Post.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/model/Post.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/model/Tag.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/model/Tag.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/repository/FileRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/repository/FileRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/repository/PostRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/repository/PostRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/service/CommentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/service/CommentService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/service/PostService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ru/bibikov/myblogbackapp/service/PostService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/ru/bibikov/myblogbackapp/service/PostServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/ru/bibikov/myblogbackapp/service/PostServiceTest.java" afterDir="false" />
-    </list>
+    <list default="true" id="97927df4-5bf7-490a-a0d6-6bd923acffa4" name="Changes" comment="CI-CD" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -247,33 +234,32 @@
       <recent name="ru.bibikov.myblogbackapp.controller" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.MyBlogBackAppApplication">
-    <configuration name="CommentServiceTest.deleteComment" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="JUnit.PostServiceTest">
+    <configuration name="CommentRestControllerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="my-blog-back-app" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ru.bibikov.myblogbackapp.service.*" />
+          <option name="PATTERN" value="ru.bibikov.myblogbackapp.controller.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="ru.bibikov.myblogbackapp.service" />
-      <option name="MAIN_CLASS_NAME" value="ru.bibikov.myblogbackapp.service.CommentServiceTest" />
-      <option name="METHOD_NAME" value="deleteComment" />
-      <option name="TEST_OBJECT" value="method" />
+      <option name="PACKAGE_NAME" value="ru.bibikov.myblogbackapp.controller" />
+      <option name="MAIN_CLASS_NAME" value="ru.bibikov.myblogbackapp.controller.CommentRestControllerTest" />
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="FileServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="ImageRestControllerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="my-blog-back-app" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ru.bibikov.myblogbackapp.service.*" />
+          <option name="PATTERN" value="ru.bibikov.myblogbackapp.controller.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="ru.bibikov.myblogbackapp.service" />
-      <option name="MAIN_CLASS_NAME" value="ru.bibikov.myblogbackapp.service.FileServiceTest" />
+      <option name="PACKAGE_NAME" value="ru.bibikov.myblogbackapp.controller" />
+      <option name="MAIN_CLASS_NAME" value="ru.bibikov.myblogbackapp.controller.ImageRestControllerTest" />
       <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -427,8 +413,8 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="JUnit.CommentServiceTest.deleteComment" />
-      <item itemvalue="JUnit.FileServiceTest" />
+      <item itemvalue="JUnit.CommentRestControllerTest" />
+      <item itemvalue="JUnit.ImageRestControllerTest" />
       <item itemvalue="JUnit.PostServiceTest" />
       <item itemvalue="JUnit.PostServiceTest.updatePostWithTagsSuccess" />
       <item itemvalue="JUnit.PostServiceTest.updatePostWithoutTagsSuccess" />
@@ -437,11 +423,11 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.PostServiceTest" />
+        <item itemvalue="JUnit.ImageRestControllerTest" />
+        <item itemvalue="JUnit.CommentRestControllerTest" />
         <item itemvalue="JUnit.PostServiceTest.updatePostWithoutTagsSuccess" />
         <item itemvalue="JUnit.PostServiceTest.updatePostWithTagsSuccess" />
-        <item itemvalue="JUnit.CommentServiceTest.deleteComment" />
-        <item itemvalue="JUnit.PostServiceTest" />
-        <item itemvalue="JUnit.FileServiceTest" />
       </list>
     </recent_temporary>
   </component>
@@ -505,7 +491,7 @@
       <workItem from="1792154804243" duration="4703000" />
       <workItem from="1794333917206" duration="4179000" />
       <workItem from="1794671745884" duration="4367000" />
-      <workItem from="1796635094151" duration="375000" />
+      <workItem from="1796635094151" duration="698000" />
     </task>
     <task id="LOCAL-00001" summary="Остановил свою работу на ошибке SQL 07006 при использовании метода updatePost. Переделал полностью код для репозитория и сервиса для постов.">
       <option name="closed" value="true" />
@@ -603,7 +589,15 @@
       <option name="project" value="LOCAL" />
       <updated>1792397308892</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="CI-CD">
+      <option name="closed" value="true" />
+      <created>1796635620620</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796635620620</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -645,7 +639,8 @@
     <MESSAGE value="Привел модели к нужному виду" />
     <MESSAGE value="Сделал сервисы для постов и комментариев" />
     <MESSAGE value="Внес некоторые правки" />
-    <option name="LAST_COMMIT_MESSAGE" value="Внес некоторые правки" />
+    <MESSAGE value="CI-CD" />
+    <option name="LAST_COMMIT_MESSAGE" value="CI-CD" />
   </component>
   <component name="XDebuggerManager">
     <watches-manager>
