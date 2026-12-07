@@ -1,8 +1,10 @@
 package ru.bibikov.myblogbackapp.repository;
 
+import jakarta.persistence.LockModeType;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Lock;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -20,6 +22,7 @@ public interface PostRepository extends JpaRepository<Post,Long> {
    Optional<Post> findByIdWithTags(@Param("id")Long id);
 
    @Modifying
+   @Lock(LockModeType.PESSIMISTIC_WRITE)
    @Query("update Post p set p.likesCount=p.likesCount+1 where p.id=:id")
    Integer incrementLikes(@Param("id")Long id);
 

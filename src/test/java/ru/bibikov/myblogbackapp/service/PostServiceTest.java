@@ -232,10 +232,9 @@ class PostServiceTest {
         Tag tagEqual=DataUtil.getTagEqualPersisted();
 
         when(repository.existsById(anyLong())).thenReturn(true);
+        when(repository.findById(anyLong())).thenReturn(Optional.of(post));
         when(tagRepository.findByName(tagJava.getName())).thenReturn(Optional.of(tagJava));
         when(tagRepository.findByName(tagEqual.getName())).thenReturn(Optional.of(tagEqual));
-        when(repository.save(any(Post.class))).thenReturn(post);
-        when(repository.findByIdWithTags(anyLong())).thenReturn(Optional.ofNullable(post));
 
         PostPreviewDto result= service.updatePost(post.getId(), post.getTitle(),post.getText(),post.getTags().stream().map(Tag::getName).toList());
 
@@ -248,31 +247,27 @@ class PostServiceTest {
         assertTrue(result.getTags().contains("Equal"));
 
         verify(repository).existsById(anyLong());
-        verify(tagRepository,times(2)).findByName(anyString());
-        verify(repository).save(any(Post.class));
-        verify(repository).findByIdWithTags(anyLong());
+        verify(repository).findById(anyLong());
+        verify(tagRepository,times(2)).findByName(anyString());;
     }
 
     @Test
-    void updatePostWithoutTagsSuccess(){
-        Post post =DataUtil.getPostPersistedWithoutTags();
+    void updatePostWithoutTagsSuccess() {
+        Post post = DataUtil.getPostPersistedWithoutTags();
 
         when(repository.existsById(anyLong())).thenReturn(true);
-        when(repository.save(any(Post.class))).thenReturn(post);
-        when(repository.findByIdWithTags(anyLong())).thenReturn(Optional.ofNullable(post));
+        when(repository.findById(anyLong())).thenReturn(Optional.of(post));
 
-        PostPreviewDto result=service.updatePost(post.getId(),post.getTitle(),post.getText(),List.of());
+        PostPreviewDto result = service.updatePost(post.getId(), post.getTitle(), post.getText(), List.of());
 
         assertNotNull(result);
-        assertEquals(post.getId(),result.getId());
-        assertEquals(post.getTitle(),result.getTitle());
-        assertEquals(post.getText(),result.getText());
+        assertEquals(post.getId(), result.getId());
+        assertEquals(post.getTitle(), result.getTitle());
+        assertEquals(post.getText(), result.getText());
 
         verify(repository).existsById(anyLong());
-        verify(repository).save(any(Post.class));
-        verify(repository).findByIdWithTags(anyLong());
+        verify(repository).findById(anyLong());
     }
-
     @Test
     void updatePostIdIsNull(){
         PostIdIsNull exception=assertThrows(PostIdIsNull.class,

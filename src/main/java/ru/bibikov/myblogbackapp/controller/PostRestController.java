@@ -1,6 +1,6 @@
 package ru.bibikov.myblogbackapp.controller;
 
-import lombok.AllArgsConstructor;
+import lombok.RequiredArgsConstructor;
 import lombok.ToString;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
@@ -17,7 +17,7 @@ import java.util.Set;
 
 @RestController
 @RequestMapping("/api/posts")
-@AllArgsConstructor
+@RequiredArgsConstructor
 @Slf4j
 @ToString
 public class PostRestController {

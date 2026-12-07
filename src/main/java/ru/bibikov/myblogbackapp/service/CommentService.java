@@ -67,9 +67,7 @@ public class CommentService {
         validatePostId(postId);
         log.info("Удаление комментария с comment_id={} и post_id={}",commentId,postId);
         repository.deleteById(commentId);
-        Post post=postRepository.findById(postId).orElseThrow(()->new PostWithIdNotFound("Post not found"));
-        post.setCommentsCount(post.getCommentsCount()-1);
-        log.info("Комментарий с comment_id={} и post_id={} успешно удален",commentId,postId);
+
     }
 
     private void validateId(Long commentId){

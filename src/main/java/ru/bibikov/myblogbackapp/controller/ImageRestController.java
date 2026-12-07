@@ -1,6 +1,6 @@
 package ru.bibikov.myblogbackapp.controller;
 
-import lombok.AllArgsConstructor;
+import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.core.io.Resource;
 import org.springframework.core.io.UrlResource;
@@ -17,7 +17,7 @@ import java.nio.file.Paths;
 
 @RestController
 @RequestMapping("/api/posts")
-@AllArgsConstructor
+@RequiredArgsConstructor
 @Slf4j
 public class ImageRestController {
     private final FileService service;

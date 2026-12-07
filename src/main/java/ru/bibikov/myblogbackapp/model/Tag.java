@@ -1,7 +1,5 @@
 package ru.bibikov.myblogbackapp.model;
 
-
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -15,8 +13,8 @@ import java.util.Set;
 @AllArgsConstructor
 @Entity
 @Table(name = "tags")
-@ToString
 public class Tag {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
@@ -24,10 +22,8 @@ public class Tag {
     @Column(name = "name")
     private String name;
 
+    @Builder.Default
     @ManyToMany(mappedBy = "tags")
-    @ToString.Exclude
-    @EqualsAndHashCode.Exclude
-    @JsonIgnore
     private Set<Post> posts=new HashSet<>();
 
 }
