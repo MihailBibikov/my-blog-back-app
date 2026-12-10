@@ -1,7 +1,7 @@
 spring:
   datasource:
     driver-class-name: org.postgresql.Driver
-    url: jdbc:postgresql://localhost:5432/myblogbackapp
+    url: jdbc:postgresql://localhost:5432/blog-back-app
     username: ${POSTGRES_USER}
     password: ${POSTGRES_PASSWORD}
 
@@ -24,7 +24,6 @@ logging:
   level:
     org.hibernate.SQL: DEBUG
     org.hibernate.orm.jdbc.bind: TRACE
-
 app:
   upload-dir: /Users/bibik/Downloads/uploads
   upload-dir-allowed-image-extensions:

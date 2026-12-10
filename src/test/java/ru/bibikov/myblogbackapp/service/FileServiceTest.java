@@ -1,4 +1,3 @@
-/*
 package ru.bibikov.myblogbackapp.service;
 
 import org.junit.jupiter.api.Test;
@@ -106,4 +105,3 @@ class FileServiceTest {
         verify(repository).save(any(Post.class));
     }
 }
-*/

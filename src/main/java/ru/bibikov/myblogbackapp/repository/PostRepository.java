@@ -22,7 +22,6 @@ public interface PostRepository extends JpaRepository<Post,Long> {
    Optional<Post> findByIdWithTags(@Param("id")Long id);
 
    @Modifying
-   @Lock(LockModeType.PESSIMISTIC_WRITE)
    @Query("update Post p set p.likesCount=p.likesCount+1 where p.id=:id")
    Integer incrementLikes(@Param("id")Long id);
 

@@ -1,4 +1,3 @@
-/*
 package ru.bibikov.myblogbackapp.controller;
 
 
@@ -227,4 +226,3 @@ class PostRestControllerTest {
     }
 
 }
-*/
